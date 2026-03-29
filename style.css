@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Khung tổng */
+.wireframe-1 {
+  max-width: 1440px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  background: #d9d9d9;
+  width: 100%;
+}
+.header-top {
+  display: flex;
+  justify-content: center; /* logo ở giữa */
+  align-items: center;
+  position: relative;
+  padding: 15px 0;
+}
+.logo {
+  font-size: 35px;
+  font-weight: bold;
+}
+.icons {
+  position: absolute;
+  right: 40px; /* icon nằm bên phải logo */
+  display: flex;
+  gap: 20px;
+  font-size: 48px; /* icon to gấp đôi */
+}
+
+/* Menu riêng, có khoảng trắng */
+.menu {
+  display: flex;
+  justify-content: center;
+  padding: 25px 0; /* khoảng trắng rõ ràng */
+  background: #fff;
+}
+.menu a {
+  margin: 0 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ff383c;
+  text-decoration: none;
+}
+.menu a:hover {
+  color: #b3261e;
+}
+
+/* Main content */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin-top: 0;
+  height: 70vh; /* giảm chiều cao ảnh để chừa khoảng trắng cho menu */
+}
+
+/* Cột trái */
+.left img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* Cột phải chia 2 hàng */
+.right {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 0;
+}
+.right img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* Banner text overlay */
+.top {
+  position: relative;
+}
+.banner-text {
+  position: absolute;
+  top: 50%;       /* giữa theo chiều dọc */
+  left: 50%;      /* giữa theo chiều ngang */
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 100%;
+}
+.new-sneaker-collection {
+  font-size: 36px;
+  font-weight: bold;
+}
+.sale-up-to-50 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff383c;
+  margin-top: 10px;
+}
+.rectangle-4 {
+  margin: 20px auto 0;
+  width: 200px;
+  height: 50px;
+  background: #b3261e;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+.rectangle-4:hover {
+  background: #ff383c;
+  cursor: pointer;
+  transform: scale(1.05);
+}
+.click-buy {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
